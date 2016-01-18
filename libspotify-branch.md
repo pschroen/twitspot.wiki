@@ -11,7 +11,7 @@ There are many methods of installing `libspotify` on OS X but the simplest so fa
 ```sh
 xcode-select --install
 ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
-brew install libspotify
+brew install homebrew/binary/libspotify
 sudo ln -s /usr/local/opt/libspotify/lib/libspotify.12.1.51.dylib /usr/local/opt/libspotify/lib/libspotify
 ```
 
