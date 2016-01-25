@@ -12,7 +12,7 @@ Transfer your `spotify_appkey.key` to your home directory.
 wget -q -O - https://apt.mopidy.com/mopidy.gpg | sudo apt-key add -
 sudo wget -q -O /etc/apt/sources.list.d/mopidy.list https://apt.mopidy.com/jessie.list
 sudo apt-get update
-sudo apt-get install libasound2-dev libspotify-dev
+sudo apt-get -y install libasound2-dev libspotify-dev
 ```
 
 Install the [libspotify branch](https://github.com/pschroen/twitspot/tree/libspotify) of twitspot.
