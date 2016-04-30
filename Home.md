@@ -7,6 +7,7 @@ Play music with Twitter and Spotify, user generated playlists and radio.
 
 * [Website](http://twitspot.io/)
 * [[libspotify branch]]
+* [[twitspot server]]
 
 
 ## Roadmap
