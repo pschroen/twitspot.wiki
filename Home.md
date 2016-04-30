@@ -1,6 +1,6 @@
 # twitspot community wiki
 
-Play music with Twitter and Spotify, user generated playlists and radio.
+Play music with Twitter, Spotify and TIDAL, user generated playlists and party starter! :)
 
 
 ## Links
