@@ -1,6 +1,6 @@
 ***
 
-By default tracks are posted to your Hashmusictag page at twitspot.io, alternatively you can host your own server or run locally with the [Headless](https://headless.io/) framework in a [Motherless configuration](https://github.com/pschroen/headless/wiki/Motherless-configuration).
+By default tracks are posted to your Hashmusictag page at [twitspot.io](http://twitspot.io/), alternatively you can host your own server or run locally with the [Headless](https://headless.io/) framework in a [Motherless configuration](https://github.com/pschroen/headless/wiki/Motherless-configuration).
 
 ```sh
 cd headless-stable
