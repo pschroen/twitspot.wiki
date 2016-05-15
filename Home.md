@@ -7,6 +7,7 @@ Play music with Twitter, Spotify and TIDAL, user generated playlists and party s
 
 * [Website](http://twitspot.io/)
 * [[libspotify branch]]
+* [[Slack integration]]
 * [[twitspot server]]
 
 
