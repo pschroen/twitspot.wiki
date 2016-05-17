@@ -1,6 +1,6 @@
 ***
 
-Bundled with twitspot is another server script you can use as a Slack integration, you can run the server with the [Headless](https://headless.io/) framework, and your Headless URL which you can enable in the *Mothership* section.
+Bundled with twitspot is another [server script](https://github.com/pschroen/twitspot/blob/master/lib/headless/scripts/slackamp.js) you can use as a Slack integration, you can run the server with the [Headless](https://headless.io/) framework, and your Headless URL which you can enable in the *Mothership* section.
 
 
 ### `master` branch
