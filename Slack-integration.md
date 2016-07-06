@@ -4,35 +4,13 @@
 
 Bundled with twitspot is a [server script](https://github.com/pschroen/twitspot/blob/master/lib/headless/scripts/slackbot.js) you can use as a Slack integration with the [Headless](https://headless.io/) framework.
 
-
-### `master` branch
-
 ```sh
 cd headless-stable
 curl -O -L https://github.com/pschroen/twitspot/archive/master.zip
 unzip -j master.zip *slackbot.js *spotify.js *tidal.js -d users/<user>/scripts
 rm master.zip
 npm install @slack/client
-npm install fluent-ffmpeg
-npm install lame
-npm install speaker
-npm install https://github.com/pschroen/node-spotify-web/archive/master.tar.gz
-npm install https://github.com/pschroen/TidalAPI/archive/master.tar.gz
-npm install twit
-npm install wav
-npm start
-```
-
-
-### `libspotify` branch
-
-```sh
-cd headless-stable
-curl -O -L https://github.com/pschroen/twitspot/archive/libspotify.zip
-unzip -j libspotify.zip *slackbot.js *spotify.js -d users/<user>/scripts
-rm libspotify.zip
-npm install @slack/client
-npm install https://github.com/pschroen/node-spotify/archive/master.tar.gz
+npm install https://github.com/FrontierPsychiatrist/node-spotify/archive/master.tar.gz
 npm install twit
 npm start
 ```
@@ -85,35 +63,13 @@ Save your integration then test out your new Bot in your channel!
 
 Bundled with twitspot is another [server script](https://github.com/pschroen/twitspot/blob/master/lib/headless/scripts/slackamp.js) you can use as a Slack integration, you can run the server with the [Headless](https://headless.io/) framework, and your Headless URL which you can enable in the *Mothership* section.
 
-
-### `master` branch
-
 ```sh
 cd headless-stable
 curl -O -L https://github.com/pschroen/twitspot/archive/master.zip
 unzip -j master.zip *slackamp.js -d users/<user>/apis
 unzip -j master.zip *spotify.js *tidal.js -d users/<user>/scripts
 rm master.zip
-npm install fluent-ffmpeg
-npm install lame
-npm install speaker
-npm install https://github.com/pschroen/node-spotify-web/archive/master.tar.gz
-npm install https://github.com/pschroen/TidalAPI/archive/master.tar.gz
-npm install twit
-npm install wav
-npm start
-```
-
-
-### `libspotify` branch
-
-```sh
-cd headless-stable
-curl -O -L https://github.com/pschroen/twitspot/archive/libspotify.zip
-unzip -j libspotify.zip *slackamp.js -d users/<user>/apis
-unzip -j libspotify.zip *spotify.js -d users/<user>/scripts
-rm libspotify.zip
-npm install https://github.com/pschroen/node-spotify/archive/master.tar.gz
+npm install https://github.com/FrontierPsychiatrist/node-spotify/archive/master.tar.gz
 npm install twit
 npm start
 ```
