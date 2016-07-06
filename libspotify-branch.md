@@ -35,6 +35,6 @@ Install the [libspotify branch](https://github.com/pschroen/twitspot/tree/libspo
 
 ```sh
 sudo npm -g install https://github.com/pschroen/twitspot/archive/libspotify.tar.gz
-mv ~/Downloads/spotify_appkey.key .
+mv ~/Downloads/spotify_appkey.key ~/
 twitspot
 ```
