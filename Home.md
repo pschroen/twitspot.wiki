@@ -1,12 +1,12 @@
 # twitspot community wiki
 
-Play music with Twitter, Spotify and TIDAL, user generated playlists and party starter! :)
+Play music with Twitter, Spotify, TIDAL and Slack, user generated playlists and party starter! :)
 
 
 ## Links
 
 * [Website](http://twitspot.io/)
-* [[libspotify branch]]
+* [[Embedded computers]]
 * [[Slack integration]]
 * [[twitspot server]]
 
