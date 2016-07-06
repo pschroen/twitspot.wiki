@@ -28,7 +28,7 @@ There are many methods of installing `libspotify` on OS X but the simplest is wi
 ```sh
 xcode-select --install
 ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
-brew install mopidy/mopidy/libspotify
+brew install libspotify
 ```
 
 Install the [libspotify branch](https://github.com/pschroen/twitspot/tree/libspotify) of twitspot.
